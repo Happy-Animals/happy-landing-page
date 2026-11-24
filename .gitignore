@@ -13,6 +13,7 @@ debug.log
 # IDE-specific files
 .vscode/
 .idea/
+_local_tests
 
 # Local build/deploy tooling
 tools/
