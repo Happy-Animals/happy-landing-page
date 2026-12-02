@@ -30,7 +30,7 @@ window.HAPPY_ANIMALS_LANDING_CONFIG = {
   visibleAnimalsByBlockchain: {
     // base: [1, 5, 9],
     robinhood: [1, 2, 3, 7, 13, 48, 75],
-    ethereum: [7],
+    ethereum: [7, 10, 21, 38, 80],
   },
 
   /*
