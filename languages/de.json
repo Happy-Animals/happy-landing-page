@@ -389,5 +389,21 @@
   "token.viewSolscan": "Auf Solscan ansehen",
   "token.pieAlt": "Kreisdiagramm mit den Verteilungsanteilen der SMILES Token",
   "animal.name.owl": "Eule",
-  "landing.tryHappySwaps": "HappySwaps ausprobieren"
+  "landing.tryHappySwaps": "HappySwaps ausprobieren",
+  "partners.title": "Happy Partners",
+  "partners.storyPrice": "250 EUR",
+  "partners.collectionPrice": "750 EUR",
+  "partners.cta": "Partner werden",
+  "partners.intro": "Verbinden Sie Ihr Unternehmen durch kreative Kampagnen und sinnvolle Geschichten mit Tierliebhabern.",
+  "partners.story": "Story-Sponsor",
+  "partners.storyBody": "Eine gesponserte Tiergeschichte, Markenpräsenz und Inhalte für soziale Medien.",
+  "partners.collection": "Kollektionspartner",
+  "partners.collectionBody": "Eine gesponserte Themenkollektion und eine gemeinsame Werbekampagne.",
+  "partners.corporate": "Unternehmensedition",
+  "partners.corporatePrice": "Ab 1.500 EUR",
+  "partners.corporateBody": "Individuelle Kampagnen und digitale Geschenke für Kunden oder Mitarbeitende.",
+  "partners.contact": "Informationen anfragen",
+  "partners.note": "Einführungsangebote. Umfang, Preis, gemeinnützige Zusagen und Lieferung werden vor der Zahlung vereinbart.",
+  "partners.associationTitle": "Vertreten Sie eine Tierschutzorganisation?",
+  "partners.associationBody": "Lassen Sie uns gemeinsam Ihre Geschichten und Initiativen bekannt machen."
 }

@@ -389,5 +389,21 @@
   "token.viewSolscan": "Voir sur Solscan",
   "token.pieAlt": "Diagramme circulaire montrant les pourcentages de distribution des tokens SMILES",
   "animal.name.owl": "Hibou",
-  "landing.tryHappySwaps": "Essayer HappySwaps"
+  "landing.tryHappySwaps": "Essayer HappySwaps",
+  "partners.title": "Happy Partners",
+  "partners.storyPrice": "250 EUR",
+  "partners.collectionPrice": "750 EUR",
+  "partners.cta": "Devenir partenaire",
+  "partners.intro": "Rapprochez votre entreprise des amoureux des animaux grâce à des campagnes créatives et des histoires porteuses de sens.",
+  "partners.story": "Sponsor d'une histoire",
+  "partners.storyBody": "Une histoire animale sponsorisée, une visibilité de marque et du contenu pour les réseaux sociaux.",
+  "partners.collection": "Partenaire de collection",
+  "partners.collectionBody": "Une collection thématique sponsorisée et une campagne promotionnelle commune.",
+  "partners.corporate": "Édition entreprise",
+  "partners.corporatePrice": "À partir de 1 500 EUR",
+  "partners.corporateBody": "Campagnes personnalisées et cadeaux numériques pour vos clients ou collaborateurs.",
+  "partners.contact": "Demander des informations",
+  "partners.note": "Offres commerciales de lancement. Le périmètre, le prix, les engagements solidaires et la livraison sont convenus avant paiement.",
+  "partners.associationTitle": "Vous représentez une association de protection animale ?",
+  "partners.associationBody": "Collaborons pour faire connaître vos histoires et vos initiatives."
 }

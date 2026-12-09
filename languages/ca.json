@@ -389,5 +389,21 @@
   "token.viewSolscan": "Veure a Solscan",
   "token.pieAlt": "Gràfic circular amb els percentatges de distribució dels tokens SMILES",
   "animal.name.owl": "Mussol",
-  "landing.tryHappySwaps": "Prova HappySwaps"
+  "landing.tryHappySwaps": "Prova HappySwaps",
+  "partners.title": "Happy Partners",
+  "partners.storyPrice": "250 EUR",
+  "partners.collectionPrice": "750 EUR",
+  "partners.cta": "Col·labora amb nosaltres",
+  "partners.intro": "Connecta la teva empresa amb amants dels animals mitjançant campanyes creatives i històries amb propòsit.",
+  "partners.story": "Patrocina una història",
+  "partners.storyBody": "Una història patrocinada, presència de marca i contingut per a xarxes socials.",
+  "partners.collection": "Patrocina una col·lecció",
+  "partners.collectionBody": "Una col·lecció temàtica patrocinada i una campanya promocional conjunta.",
+  "partners.corporate": "Edició corporativa",
+  "partners.corporatePrice": "Des de 1.500 EUR",
+  "partners.corporateBody": "Campanyes personalitzades i regals digitals per a clients o empleats.",
+  "partners.contact": "Sol·licita informació",
+  "partners.note": "Ofertes comercials inicials. L'abast, el preu, els compromisos solidaris i el lliurament s'acorden abans del pagament.",
+  "partners.associationTitle": "Representes una associació de protecció animal?",
+  "partners.associationBody": "Col·laborem per donar visibilitat a les vostres històries i iniciatives."
 }

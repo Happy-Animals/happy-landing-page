@@ -389,5 +389,21 @@
   "token.viewSolscan": "Solscan에서 보기",
   "token.pieAlt": "SMILES Token 배분 비율을 보여주는 원형 차트",
   "animal.name.owl": "올빼미",
-  "landing.tryHappySwaps": "HappySwaps 체험하기"
+  "landing.tryHappySwaps": "HappySwaps 체험하기",
+  "partners.title": "Happy Partners",
+  "partners.storyPrice": "250 EUR",
+  "partners.collectionPrice": "750 EUR",
+  "partners.cta": "파트너 되기",
+  "partners.intro": "창의적인 캠페인과 의미 있는 이야기를 통해 기업과 동물 애호가를 연결하세요.",
+  "partners.story": "스토리 스폰서",
+  "partners.storyBody": "후원 동물 이야기, 브랜드 홍보 및 소셜 미디어 콘텐츠.",
+  "partners.collection": "컬렉션 파트너",
+  "partners.collectionBody": "후원 테마 컬렉션과 공동 홍보 캠페인.",
+  "partners.corporate": "기업용 에디션",
+  "partners.corporatePrice": "1,500 EUR부터",
+  "partners.corporateBody": "고객 또는 직원을 위한 맞춤형 캠페인과 디지털 선물.",
+  "partners.contact": "상세 정보 요청",
+  "partners.note": "초기 상업 제안입니다. 범위, 가격, 사회공헌 약속 및 제공 조건은 결제 전에 합의합니다.",
+  "partners.associationTitle": "동물 보호 단체를 대표하시나요?",
+  "partners.associationBody": "여러분의 이야기와 활동을 알리기 위해 함께 협력해요."
 }

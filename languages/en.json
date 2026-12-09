@@ -389,5 +389,21 @@
   "token.viewSolscan": "View on Solscan",
   "token.pieAlt": "Pie chart showing the token distribution percentages for SMILES Tokens",
   "animal.name.owl": "Owl",
-  "landing.tryHappySwaps": "Try HappySwaps"
+  "landing.tryHappySwaps": "Try HappySwaps",
+  "partners.cta": "Become a Partner",
+  "partners.title": "Happy Partners",
+  "partners.intro": "Connect your business with animal lovers through creative campaigns and meaningful stories.",
+  "partners.story": "Story Sponsor",
+  "partners.storyPrice": "250 EUR",
+  "partners.storyBody": "A sponsored animal story, brand recognition and social media content.",
+  "partners.collection": "Collection Partner",
+  "partners.collectionPrice": "750 EUR",
+  "partners.collectionBody": "A sponsored themed collection and a coordinated promotional campaign.",
+  "partners.corporate": "Corporate Edition",
+  "partners.corporatePrice": "From 1,500 EUR",
+  "partners.corporateBody": "Custom campaigns and digital gifts for your customers or employees.",
+  "partners.contact": "Request details",
+  "partners.note": "Introductory commercial offers. Scope, pricing, impact commitments and delivery are agreed before payment.",
+  "partners.associationTitle": "Do you represent an animal welfare organization?",
+  "partners.associationBody": "Let's work together to share your stories and initiatives."
 }

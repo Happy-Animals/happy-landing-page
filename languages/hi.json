@@ -389,5 +389,21 @@
   "token.viewSolscan": "Solscan पर देखें",
   "token.pieAlt": "SMILES टोकन वितरण प्रतिशत दिखाने वाला पाई चार्ट",
   "animal.name.owl": "उल्लू",
-  "landing.tryHappySwaps": "HappySwaps आज़माएँ"
+  "landing.tryHappySwaps": "HappySwaps आज़माएँ",
+  "partners.title": "Happy Partners",
+  "partners.storyPrice": "250 EUR",
+  "partners.collectionPrice": "750 EUR",
+  "partners.cta": "हमारे साझेदार बनें",
+  "partners.intro": "रचनात्मक अभियानों और सार्थक कहानियों के माध्यम से अपने व्यवसाय को पशु प्रेमियों से जोड़ें।",
+  "partners.story": "कहानी प्रायोजक",
+  "partners.storyBody": "एक प्रायोजित पशु कहानी, ब्रांड की पहचान और सोशल मीडिया सामग्री।",
+  "partners.collection": "संग्रह साझेदार",
+  "partners.collectionBody": "एक प्रायोजित विषयगत संग्रह और संयुक्त प्रचार अभियान।",
+  "partners.corporate": "कॉर्पोरेट संस्करण",
+  "partners.corporatePrice": "1,500 EUR से",
+  "partners.corporateBody": "ग्राहकों या कर्मचारियों के लिए अनुकूलित अभियान और डिजिटल उपहार।",
+  "partners.contact": "जानकारी का अनुरोध करें",
+  "partners.note": "प्रारंभिक व्यावसायिक प्रस्ताव। भुगतान से पहले कार्यक्षेत्र, मूल्य, सामाजिक प्रतिबद्धताओं और वितरण पर सहमति होगी।",
+  "partners.associationTitle": "क्या आप किसी पशु कल्याण संगठन का प्रतिनिधित्व करते हैं?",
+  "partners.associationBody": "आइए मिलकर आपकी कहानियों और पहलों को लोगों तक पहुँचाएँ।"
 }

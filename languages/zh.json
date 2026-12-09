@@ -389,5 +389,21 @@
   "token.viewSolscan": "在 Solscan 查看",
   "token.pieAlt": "显示 SMILES Token 分配比例的饼图",
   "animal.name.owl": "猫头鹰",
-  "landing.tryHappySwaps": "体验 HappySwaps"
+  "landing.tryHappySwaps": "体验 HappySwaps",
+  "partners.title": "Happy Partners",
+  "partners.storyPrice": "250 EUR",
+  "partners.collectionPrice": "750 EUR",
+  "partners.cta": "成为合作伙伴",
+  "partners.intro": "通过创意活动和有意义的故事，让您的企业与动物爱好者建立联系。",
+  "partners.story": "故事赞助商",
+  "partners.storyBody": "赞助动物故事、品牌展示及社交媒体内容。",
+  "partners.collection": "系列合作伙伴",
+  "partners.collectionBody": "赞助主题收藏系列及联合推广活动。",
+  "partners.corporate": "企业定制版",
+  "partners.corporatePrice": "1,500 EUR 起",
+  "partners.corporateBody": "为客户或员工提供定制活动和数字礼品。",
+  "partners.contact": "咨询详情",
+  "partners.note": "初期商业合作方案。服务范围、价格、公益承诺和交付条件将在付款前商定。",
+  "partners.associationTitle": "您代表动物保护组织吗？",
+  "partners.associationBody": "让我们携手传播您的故事和公益倡议。"
 }

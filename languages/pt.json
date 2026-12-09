@@ -389,5 +389,21 @@
   "token.viewSolscan": "Ver no Solscan",
   "token.pieAlt": "Gráfico circular com as percentagens de distribuição dos tokens SMILES",
   "animal.name.owl": "Coruja",
-  "landing.tryHappySwaps": "Experimentar HappySwaps"
+  "landing.tryHappySwaps": "Experimentar HappySwaps",
+  "partners.title": "Happy Partners",
+  "partners.storyPrice": "250 EUR",
+  "partners.collectionPrice": "750 EUR",
+  "partners.cta": "Seja nosso parceiro",
+  "partners.intro": "Conecte a sua empresa com amantes dos animais através de campanhas criativas e histórias com propósito.",
+  "partners.story": "Patrocinador de histórias",
+  "partners.storyBody": "Uma história patrocinada, presença da marca e conteúdo para redes sociais.",
+  "partners.collection": "Parceiro de coleção",
+  "partners.collectionBody": "Uma coleção temática patrocinada e uma campanha promocional conjunta.",
+  "partners.corporate": "Edição empresarial",
+  "partners.corporatePrice": "A partir de 1.500 EUR",
+  "partners.corporateBody": "Campanhas personalizadas e presentes digitais para clientes ou colaboradores.",
+  "partners.contact": "Solicitar informações",
+  "partners.note": "Ofertas comerciais iniciais. O âmbito, o preço, os compromissos solidários e a entrega são acordados antes do pagamento.",
+  "partners.associationTitle": "Representa uma associação de proteção animal?",
+  "partners.associationBody": "Vamos colaborar para dar visibilidade às vossas histórias e iniciativas."
 }

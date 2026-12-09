@@ -389,5 +389,21 @@
   "token.viewSolscan": "Solscan'de görüntüle",
   "token.pieAlt": "SMILES Token dağılım yüzdelerini gösteren pasta grafik",
   "animal.name.owl": "Baykuş",
-  "landing.tryHappySwaps": "HappySwaps’ı dene"
+  "landing.tryHappySwaps": "HappySwaps’ı dene",
+  "partners.title": "Happy Partners",
+  "partners.storyPrice": "250 EUR",
+  "partners.collectionPrice": "750 EUR",
+  "partners.cta": "İş ortağımız olun",
+  "partners.intro": "Yaratıcı kampanyalar ve anlamlı hikâyeler aracılığıyla işletmenizi hayvanseverlerle buluşturun.",
+  "partners.story": "Hikâye sponsoru",
+  "partners.storyBody": "Sponsorlu bir hayvan hikâyesi, marka görünürlüğü ve sosyal medya içeriği.",
+  "partners.collection": "Koleksiyon ortağı",
+  "partners.collectionBody": "Sponsorlu tematik koleksiyon ve ortak tanıtım kampanyası.",
+  "partners.corporate": "Kurumsal edisyon",
+  "partners.corporatePrice": "1.500 EUR'dan başlayan",
+  "partners.corporateBody": "Müşteriler veya çalışanlar için özel kampanyalar ve dijital hediyeler.",
+  "partners.contact": "Bilgi isteyin",
+  "partners.note": "Başlangıç ticari teklifleri. Kapsam, fiyat, sosyal destek taahhütleri ve teslimat ödeme öncesinde kararlaştırılır.",
+  "partners.associationTitle": "Bir hayvan koruma kuruluşunu mu temsil ediyorsunuz?",
+  "partners.associationBody": "Hikâyelerinizi ve girişimlerinizi duyurmak için birlikte çalışalım."
 }

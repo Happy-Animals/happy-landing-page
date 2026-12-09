@@ -389,5 +389,21 @@
   "token.viewSolscan": "Solscanで見る",
   "token.pieAlt": "SMILES Tokenの配分割合を示す円グラフ",
   "animal.name.owl": "フクロウ",
-  "landing.tryHappySwaps": "HappySwapsを試す"
+  "landing.tryHappySwaps": "HappySwapsを試す",
+  "partners.title": "Happy Partners",
+  "partners.storyPrice": "250 EUR",
+  "partners.collectionPrice": "750 EUR",
+  "partners.cta": "パートナーになる",
+  "partners.intro": "創造的なキャンペーンと意義のあるストーリーを通じて、企業と動物愛好家をつなぎます。",
+  "partners.story": "ストーリースポンサー",
+  "partners.storyBody": "スポンサー付きの動物ストーリー、ブランド紹介、SNS向けコンテンツ。",
+  "partners.collection": "コレクションパートナー",
+  "partners.collectionBody": "スポンサー付きのテーマ別コレクションと共同プロモーション。",
+  "partners.corporate": "法人向けエディション",
+  "partners.corporatePrice": "1,500 EURから",
+  "partners.corporateBody": "顧客や従業員向けの特別キャンペーンとデジタルギフト。",
+  "partners.contact": "詳細を問い合わせる",
+  "partners.note": "初回向け商業プラン。内容、価格、社会貢献への取り組み、納品条件は支払い前に合意します。",
+  "partners.associationTitle": "動物保護団体の方ですか？",
+  "partners.associationBody": "皆さまの活動やストーリーを広めるために協力しましょう。"
 }

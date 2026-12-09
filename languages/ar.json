@@ -389,5 +389,21 @@
   "token.viewSolscan": "عرض على Solscan",
   "token.pieAlt": "مخطط دائري يوضح نسب توزيع SMILES Token",
   "animal.name.owl": "بومة",
-  "landing.tryHappySwaps": "جرّب HappySwaps"
+  "landing.tryHappySwaps": "جرّب HappySwaps",
+  "partners.title": "Happy Partners",
+  "partners.storyPrice": "250 EUR",
+  "partners.collectionPrice": "750 EUR",
+  "partners.cta": "كن شريكًا لنا",
+  "partners.intro": "اربط أعمالك بمحبي الحيوانات من خلال حملات إبداعية وقصص هادفة.",
+  "partners.story": "راعي قصة",
+  "partners.storyBody": "قصة حيوان برعاية تجارية، وإبراز العلامة التجارية، ومحتوى لوسائل التواصل الاجتماعي.",
+  "partners.collection": "شريك مجموعة",
+  "partners.collectionBody": "مجموعة موضوعية برعاية تجارية وحملة ترويجية مشتركة.",
+  "partners.corporate": "إصدار للشركات",
+  "partners.corporatePrice": "ابتداءً من 1500 EUR",
+  "partners.corporateBody": "حملات مخصصة وهدايا رقمية للعملاء أو الموظفين.",
+  "partners.contact": "اطلب التفاصيل",
+  "partners.note": "عروض تجارية أولية. يتم الاتفاق على النطاق والسعر والالتزامات المجتمعية والتسليم قبل الدفع.",
+  "partners.associationTitle": "هل تمثل جمعية لحماية الحيوانات؟",
+  "partners.associationBody": "لنتعاون معًا للتعريف بقصصكم ومبادراتكم."
 }

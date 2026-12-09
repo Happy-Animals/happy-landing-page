@@ -770,6 +770,303 @@
         outline: 3px solid #623c94;
         outline-offset: 4px;
       }
+
+
+      .happy-partners {
+        min-height: 100vh;
+        scroll-snap-align: start;
+        box-sizing: border-box;
+        padding: 80px 20px 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        background: #fff7ed;
+      }
+
+      .partners-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        margin: 24px auto;
+      }
+
+      .partner-card {
+        background: white;
+        border: 1px solid #eadfd4;
+        border-radius: 22px;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 13px;
+        box-shadow: 0 5px 15px #0000000c;
+        transition: box-shadow .2s ease;
+      }
+
+      .partner-card:hover {
+        box-shadow: 0 8px 22px #29100215;
+      }
+
+      .partner-icon {
+        width: 58px;
+        height: 58px;
+        border-radius: 50%;
+        background: #fff0e4;
+        color: #a94721;
+        display: grid;
+        place-items: center;
+      }
+
+      .partner-icon svg {
+        width: 32px;
+        height: 32px;
+      }
+
+      .partner-card h3 {
+        margin: 0;
+        font-size: clamp(1.05rem, 1.4vw, 1.35rem);
+      }
+
+      .partner-price {
+        font-size: 1.7rem;
+        font-weight: 700;
+        color: #a94721;
+      }
+
+      .partner-card p {
+        font-size: 1rem;
+        flex: 1;
+      }
+
+      .partner-link {
+        box-sizing: border-box;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 20px;
+        border-radius: 25px;
+        background: #ff7f50;
+        color: #291002;
+        font-family: "DynaPuff", cursive;
+        font-size: 1rem;
+        font-weight: 700;
+        text-decoration: none;
+        text-align: center;
+        transition: background-color .2s ease;
+      }
+
+      .partner-link:hover {
+        background: #ffad90;
+      }
+
+      .partner-link:focus-visible,
+      .partners-footer-link:focus-visible {
+        outline: 3px solid #ff7f50;
+        outline-offset: 4px;
+      }
+
+      .partner-card .partner-link {
+        width: 100%;
+      }
+
+      .partner-hero-actions {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      .partner-hero-actions .cta-buttona,
+      .partner-hero-actions .partner-hero-link {
+        margin: 0;
+        font-size: clamp(1rem, 1.2vw, 1.3rem);
+        box-sizing: border-box;
+      }
+
+      .partner-hero-link {
+        background: rgba(255,255,255,.75);
+        color: #a94721;
+        border: 2px solid #ff7f50;
+        padding: 8px 20px;
+      }
+
+      .partner-hero-link:hover {
+        background: #fff0e4;
+      }
+
+      .partners-note {
+        font-size: .85rem;
+        color: #555;
+      }
+
+      .partners-association {
+        margin-top: 20px;
+        padding-top: 18px;
+        border-top: 1px solid #eadfd4;
+      }
+
+      .partners-association h3 {
+        margin: 0 0 8px;
+        font-size: 1.2rem;
+      }
+
+      .partners-association p {
+        font-size: 1rem;
+        margin-bottom: 12px;
+      }
+
+      .partners-association .partner-link {
+        background: transparent;
+        border: 2px solid #ff7f50;
+        color: #a94721;
+        padding: 8px 20px;
+      }
+
+      .additional-links .partners-footer-link {
+        background: transparent;
+        border: 2px solid #ff7f50;
+        color: white;
+        padding: 8px 20px;
+      }
+
+      .additional-links .partners-footer-link:hover {
+        background: #ff7f50;
+        color: #291002;
+      }
+
+      @media (max-width: 768px) {
+        .happy-partners {
+          padding: 80px 16px 50px;
+        }
+
+        .partners-grid {
+          grid-template-columns: 1fr;
+          gap: 16px;
+        }
+
+        .partner-card {
+          padding: 20px;
+        }
+
+        .partner-hero-actions {
+          flex-direction: column;
+          gap: 12px;
+          max-width: 100%;
+        }
+      }
+
+      @media (max-height: 760px) and (min-width: 769px) {
+        .partner-card {
+          padding: 18px;
+          gap: 10px;
+        }
+
+        .partners-grid {
+          margin: 18px auto;
+        }
+
+        .partner-icon {
+          width: 48px;
+          height: 48px;
+        }
+      }
+
+      /* K.1F.1 compact partners */
+
+      .happy-partners h2 {
+        margin: 0 0 20px;
+      }
+
+      @media (min-width: 769px) {
+        .happy-partners {
+          padding: 75px 20px 30px;
+        }
+
+        .partners-grid {
+          margin: 20px auto;
+        }
+
+        .partner-card {
+          padding: 20px;
+          gap: 10px;
+        }
+
+        .partner-icon {
+          width: 48px;
+          height: 48px;
+        }
+
+        .partner-icon svg {
+          width: 28px;
+          height: 28px;
+        }
+
+        .partners-association {
+          display: grid;
+          grid-template-columns: minmax(0, 1fr) auto;
+          align-items: center;
+          column-gap: 24px;
+          row-gap: 6px;
+          margin-top: 16px;
+          padding-top: 16px;
+          text-align: start;
+        }
+
+        .partners-association h3 {
+          grid-column: 1;
+          grid-row: 1;
+          margin: 0;
+        }
+
+        .partners-association p {
+          grid-column: 1;
+          grid-row: 2;
+          margin: 0;
+        }
+
+        .partners-association .partner-link {
+          grid-column: 2;
+          grid-row: 1 / span 2;
+          max-width: 260px;
+        }
+      }
+
+      @media (max-height: 800px) and (min-width: 769px) {
+        .happy-partners {
+          padding-top: 65px;
+          padding-bottom: 20px;
+        }
+
+        .happy-partners h2 {
+          margin-bottom: 12px;
+          font-size: clamp(1.5rem, 3vw, 2.5rem);
+        }
+
+        .happy-partners > .container > p:not(.partners-note) {
+          font-size: clamp(1rem, 1.5vw, 1.2rem);
+        }
+
+        .partner-card {
+          padding: 16px;
+          gap: 8px;
+        }
+
+        .partners-grid {
+          margin: 14px auto;
+          gap: 14px;
+        }
+
+        .partner-icon {
+          width: 40px;
+          height: 40px;
+        }
+
+        .partner-price {
+          font-size: 1.4rem;
+        }
+      }
     </style>
   </head>
   <body class="landing-page" data-i18n-page-title="landing.pageTitle">
@@ -861,13 +1158,18 @@
             Join the Happy Animals NFT project. Collect rare animal-themed NFTs
             and contribute to conservation efforts.
           </p>
-          <button
+          <div class="partner-hero-actions">
+<button
             class="cta-buttona"
             onclick="openModal('exploreCollections')"
             data-i18n="landing.exploreCollections"
           >
             Explore Collections
           </button>
+<a class="partner-link partner-hero-link"
+            href="#partners"
+            data-i18n="partners.cta">Become a Partner</a>
+</div>
         </div>
       </div>
     </section>
@@ -931,6 +1233,9 @@
     </section>
 
     <!-- Lottery Section -->
+
+
+
     <section id="lottery" class="lottery">
       <div class="container">
         <div class="content-wrapper">
@@ -1004,6 +1309,81 @@
     </section>
 
     <!-- Footer -->
+    <section id="partners" class="happy-partners">
+      <div class="container">
+        <h2 data-i18n="partners.title">Happy Partners</h2>
+        <p data-i18n="partners.intro">Connect your business with animal lovers through creative campaigns and meaningful stories.</p>
+        <div class="partners-grid">
+          <article class="partner-card">
+
+    <div class="partner-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="1.7"
+        stroke-linecap="round" stroke-linejoin="round"
+        focusable="false">
+    <path d="M12 7c-3-3-7-3-10-2v14c4-1 7 0 10 2 3-2 6-3 10-2V5c-3-1-7-1-10 2Z"/>
+    <path d="M12 7v14M5 9h3M5 13h3M16 9h3M16 13h3"/></svg>
+    </div>
+    <h3 data-i18n="partners.story">Story Sponsor</h3>
+            <div class="partner-price" data-i18n="partners.storyPrice">250 EUR</div>
+            <p data-i18n="partners.storyBody">A sponsored animal story, brand recognition and social media content.</p>
+            <a class="partner-link"
+              href="mailto:dev@happyanimals.xyz?subject=Happy%20Animals%20-%20Story%20Sponsor"
+              data-i18n="partners.contact">Request details</a>
+          </article>
+
+          <article class="partner-card">
+
+    <div class="partner-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="1.7"
+        stroke-linecap="round" stroke-linejoin="round"
+        focusable="false">
+    <ellipse cx="5" cy="8" rx="2.4" ry="3.1"/>
+    <ellipse cx="10" cy="5" rx="2.2" ry="3"/>
+    <ellipse cx="15" cy="5" rx="2.2" ry="3"/>
+    <ellipse cx="20" cy="8" rx="2.4" ry="3.1"/>
+    <path d="M5 17c0-3 4-7 7-7s7 4 7 7c0 3-3 4-7 2-4 2-7 1-7-2Z" fill="#ffc5aa"/></svg>
+    </div>
+    <h3 data-i18n="partners.collection">Collection Partner</h3>
+            <div class="partner-price" data-i18n="partners.collectionPrice">750 EUR</div>
+            <p data-i18n="partners.collectionBody">A sponsored themed collection and a coordinated promotional campaign.</p>
+            <a class="partner-link"
+              href="mailto:dev@happyanimals.xyz?subject=Happy%20Animals%20-%20Collection%20Partner"
+              data-i18n="partners.contact">Request details</a>
+          </article>
+
+          <article class="partner-card">
+
+    <div class="partner-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="1.7"
+        stroke-linecap="round" stroke-linejoin="round"
+        focusable="false">
+    <rect x="3" y="9" width="18" height="4" rx="1"/>
+    <path d="M5 13v9h14v-9M12 9v13"/>
+    <path d="M12 9C3 9 4 1 8 3c3 1 4 6 4 6ZM12 9c9 0 8-8 4-6-3 1-4 6-4 6Z"/></svg>
+    </div>
+    <h3 data-i18n="partners.corporate">Corporate Edition</h3>
+            <div class="partner-price" data-i18n="partners.corporatePrice">From 1,500 EUR</div>
+            <p data-i18n="partners.corporateBody">Custom campaigns and digital gifts for your customers or employees.</p>
+            <a class="partner-link"
+              href="mailto:dev@happyanimals.xyz?subject=Happy%20Animals%20-%20Corporate%20Edition"
+              data-i18n="partners.contact">Request details</a>
+          </article>
+        </div>
+        <p class="partners-note" data-i18n="partners.note">Introductory commercial offers. Scope, pricing, impact commitments and delivery are agreed before payment.</p>
+
+        <div class="partners-association">
+          <h3 data-i18n="partners.associationTitle">Do you represent an animal welfare organization?</h3>
+          <p data-i18n="partners.associationBody">Let's work together to share your stories and initiatives.</p>
+          <a class="partner-link"
+            href="mailto:dev@happyanimals.xyz?subject=Happy%20Animals%20-%20Association%20collaboration"
+            data-i18n="partners.contact">Request details</a>
+        </div>
+      </div>
+    </section>
+
     <footer id="contact" class="footer">
       <div class="container">
         <div class="text-content">
@@ -1068,6 +1448,9 @@
               >
                 Explore Collections
               </button>
+              <a class="cta-buttona partners-footer-link"
+                href="#partners"
+                data-i18n="partners.cta">Become a Partner</a>
               <!-- Footer Button -->
               <button id="footerLaunchAppButton" class="cta-buttona" disabled>
                 <span id="footerCountdownTimer"></span>
@@ -1595,7 +1978,11 @@
     <script>
       // Ensure page loads at the top
       window.onload = () => {
-        window.scrollTo(0, 0); // Scroll to the top on page load
+        if (window.location.hash === "#partners") {
+          document.getElementById("partners")?.scrollIntoView();
+        } else {
+          window.scrollTo(0, 0);
+        }
       };
 
       // Scroll lock variables
@@ -1604,6 +1991,45 @@
 
       // Smooth scroll function with scroll lock
       document.addEventListener("wheel", (event) => {
+        const partnerSection = document.getElementById("partners");
+        if (partnerSection && event.deltaY !== 0 && !event.ctrlKey) {
+          const bounds = partnerSection.getBoundingClientRect();
+          const inside = bounds.top <= 12 && bounds.bottom > 12;
+
+          if (inside) {
+            if (scrollLocked) {
+              if (event.cancelable) event.preventDefault();
+              return;
+            }
+
+            const down = event.deltaY > 0;
+            const atEnd = bounds.bottom <= window.innerHeight + 12;
+            const atStart = bounds.top >= -12;
+
+            if ((down && atEnd) || (!down && atStart)) {
+              if (event.cancelable) event.preventDefault();
+
+              scrollLocked = true;
+
+              document.getElementById(
+                down ? "contact" : "donation"
+              )?.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+              });
+
+              setTimeout(() => {
+                scrollLocked = false;
+              }, scrollDelay);
+
+              return;
+            }
+
+            // Taller sections remain naturally scrollable.
+            return;
+          }
+        }
+
         if (scrollLocked) return; // If scroll is locked, do nothing
 
         scrollLocked = true; // Lock the scroll
@@ -1618,7 +2044,7 @@
         setTimeout(() => {
           scrollLocked = false;
         }, scrollDelay);
-      });
+      }, { passive: false });
     </script>
 
     <script>
@@ -1671,6 +2097,19 @@
           // Default: down arrow and black logo text
           scrollArrow.innerHTML = "&#x2193;"; // Downward arrow
           scrollArrow.onclick = function () {
+            const bounds = document.getElementById("partners")
+              ?.getBoundingClientRect();
+
+            if (bounds && bounds.top <= 12 &&
+                bounds.bottom > 12 &&
+                bounds.bottom <= window.innerHeight + 12) {
+              document.getElementById("contact")?.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+              });
+              return;
+            }
+
             window.scrollBy({ top: window.innerHeight, behavior: "smooth" });
           };
           logoText.style.color = "#333"; // Change logo text to black
