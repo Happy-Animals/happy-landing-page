@@ -49,7 +49,12 @@
   }
 
   async function loadLanguage(languageCode) {
-    const response = await fetch(`./languages/${languageCode}.json`);
+    const version = new URL(document.currentScript?.src || location.href)
+      .searchParams.get("v") || "20261209-partners-v2";
+    const response = await fetch(
+      `./languages/${languageCode}.json?v=${encodeURIComponent(version)}`,
+      { cache: "no-store" },
+    );
 
     if (!response.ok) {
       throw new Error(`Could not load language: ${languageCode}`);
@@ -140,26 +145,34 @@
     );
   }
 
+  let languageRequestId = 0;
+
   async function initializeLanguage(nextLanguage = language) {
-    language = isAvailableLanguage(nextLanguage)
+    const requestId = ++languageRequestId;
+
+    const selected = isAvailableLanguage(nextLanguage)
       ? nextLanguage
       : FALLBACK_LANGUAGE;
 
-    applyDocumentDirection();
+    let nextTranslations;
 
     try {
       if (Object.keys(fallbackTranslations).length === 0) {
         fallbackTranslations = await loadLanguage(FALLBACK_LANGUAGE);
       }
 
-      translations =
-        language === FALLBACK_LANGUAGE
-          ? fallbackTranslations
-          : await loadLanguage(language);
+      nextTranslations = selected === FALLBACK_LANGUAGE
+        ? fallbackTranslations
+        : await loadLanguage(selected);
     } catch (error) {
       console.warn(error);
-      translations = fallbackTranslations;
+      nextTranslations = fallbackTranslations;
     }
+
+    if (requestId !== languageRequestId) return;
+
+    language = selected;
+    translations = nextTranslations;
 
     applyDocumentDirection();
     applyStaticTranslations();
